@@ -4,3 +4,4 @@
 
 python-lekin: 使用python实现的计划排产应用。
 
+## 技术路线
