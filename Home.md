@@ -1,4 +1,4 @@
-[logo](https://github.com/yuetan1988/python-lekin/blob/master/docs/source/_static/logo.svg)
+![logo](https://github.com/yuetan1988/python-lekin/blob/master/docs/source/_static/logo.svg)
 
 ## 项目简介
 
